@@ -1,0 +1,918 @@
+job id: 002192
+read solute atoms, totaling 50194 atoms
+
+iteration: 1
+cavity size: 4.2
+action: rotate along yz-axis by 141.978 degree
+action: translate along x-axis by 1.90505Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 201.452Å 1408.71Å 1404.2Å 
+solvent box dimension: 11 75 74
+x max,min: 208.071 -2.288
+y max,min: 1424.4 -1.829
+z max,min: 1405.44 -2.549
+cell-length: 6 A
+cell dimension: 36 238 235
+add solvent ... done
+total number of surface solvent molecule added: 13186800
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 83569 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 254247
+	scanning layer 2 ... possible cavity solvent number: 3152
+	scanning layer 3 ... possible cavity solvent number: 865
+	scanning layer 4 ... possible cavity solvent number: 256
+	scanning layer 5 ... possible cavity solvent number: 78
+	scanning layer 6 ... possible cavity solvent number: 23
+	scanning layer 7 ... possible cavity solvent number: 8
+	scanning layer 8 ... possible cavity solvent number: 1
+	scanning layer 9 ... possible cavity solvent number: 1
+done 
+removed 5895 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 61797
+finished iteration 1
+
+
+iteration: 2
+cavity size: 4.2
+action: rotate along xy-axis by 328.193 degree
+action: translate along x-axis by 1.67126Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 683.788Å 944.867Å 1011.68Å 
+solvent box dimension: 36 50 54
+x max,min: 683.071 -2.288
+y max,min: 949.401 -1.829
+z max,min: 1025.44 -2.549
+cell-length: 6 A
+cell dimension: 115 159 172
+add solvent ... done
+total number of surface solvent molecule added: 20995200
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 85618 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 257627
+	scanning layer 2 ... possible cavity solvent number: 3193
+	scanning layer 3 ... possible cavity solvent number: 796
+	scanning layer 4 ... possible cavity solvent number: 240
+	scanning layer 5 ... possible cavity solvent number: 92
+	scanning layer 6 ... possible cavity solvent number: 42
+	scanning layer 7 ... possible cavity solvent number: 17
+	scanning layer 8 ... possible cavity solvent number: 8
+	scanning layer 9 ... possible cavity solvent number: 4
+	scanning layer 10 ... possible cavity solvent number: 1
+	scanning layer 11 ... possible cavity solvent number: 1
+done 
+removed 5847 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 61659
+finished iteration 2
+
+
+iteration: 3
+cavity size: 4.2
+action: rotate along xy-axis by 276.563 degree
+action: translate along x-axis by -0.922753Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 1026.25Å 301.156Å 1011.68Å 
+solvent box dimension: 55 16 54
+x max,min: 1044.07 -2.288
+y max,min: 303.401 -1.829
+z max,min: 1025.44 -2.549
+cell-length: 6 A
+cell dimension: 175 51 172
+add solvent ... done
+total number of surface solvent molecule added: 10264320
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 87665 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 261823
+	scanning layer 2 ... possible cavity solvent number: 3237
+	scanning layer 3 ... possible cavity solvent number: 861
+	scanning layer 4 ... possible cavity solvent number: 277
+	scanning layer 5 ... possible cavity solvent number: 84
+	scanning layer 6 ... possible cavity solvent number: 24
+	scanning layer 7 ... possible cavity solvent number: 10
+	scanning layer 8 ... possible cavity solvent number: 3
+	scanning layer 9 ... possible cavity solvent number: 1
+done 
+removed 5937 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 63597
+finished iteration 3
+
+
+iteration: 4
+cavity size: 4.2
+action: rotate along xz-axis by 171.863 degree
+action: translate along x-axis by 0.302232Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 333.446Å 1011.68Å 1021.89Å 
+solvent box dimension: 18 54 54
+x max,min: 341.071 -2.288
+y max,min: 1025.4 -1.829
+z max,min: 1025.44 -2.549
+cell-length: 6 A
+cell dimension: 58 172 172
+add solvent ... done
+total number of surface solvent molecule added: 11337408
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 82020 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 250991
+	scanning layer 2 ... possible cavity solvent number: 3067
+	scanning layer 3 ... possible cavity solvent number: 806
+	scanning layer 4 ... possible cavity solvent number: 239
+	scanning layer 5 ... possible cavity solvent number: 74
+	scanning layer 6 ... possible cavity solvent number: 25
+	scanning layer 7 ... possible cavity solvent number: 10
+	scanning layer 8 ... possible cavity solvent number: 5
+	scanning layer 9 ... possible cavity solvent number: 1
+	scanning layer 10 ... possible cavity solvent number: 1
+done 
+removed 5727 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 58908
+finished iteration 4
+
+
+iteration: 5
+cavity size: 4.2
+action: rotate along yz-axis by 184.824 degree
+action: translate along x-axis by -0.757207Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 198.697Å 1084.7Å 1091.48Å 
+solvent box dimension: 11 58 58
+x max,min: 208.071 -2.288
+y max,min: 1101.4 -1.829
+z max,min: 1101.44 -2.549
+cell-length: 6 A
+cell dimension: 36 184 184
+add solvent ... done
+total number of surface solvent molecule added: 7992864
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 88587 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 261784
+	scanning layer 2 ... possible cavity solvent number: 3331
+	scanning layer 3 ... possible cavity solvent number: 822
+	scanning layer 4 ... possible cavity solvent number: 240
+	scanning layer 5 ... possible cavity solvent number: 75
+	scanning layer 6 ... possible cavity solvent number: 19
+	scanning layer 7 ... possible cavity solvent number: 8
+	scanning layer 8 ... possible cavity solvent number: 4
+	scanning layer 9 ... possible cavity solvent number: 2
+	scanning layer 10 ... possible cavity solvent number: 1
+done 
+removed 6113 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 62745
+finished iteration 5
+
+
+iteration: 6
+cavity size: 4.2
+action: rotate along yz-axis by 228.856 degree
+action: translate along x-axis by 2.33069Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 202.474Å 1410.91Å 1416.26Å 
+solvent box dimension: 11 75 75
+x max,min: 208.071 -2.288
+y max,min: 1424.4 -1.829
+z max,min: 1424.44 -2.549
+cell-length: 6 A
+cell dimension: 36 238 238
+add solvent ... done
+total number of surface solvent molecule added: 13365000
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 83240 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 253532
+	scanning layer 2 ... possible cavity solvent number: 3127
+	scanning layer 3 ... possible cavity solvent number: 859
+	scanning layer 4 ... possible cavity solvent number: 253
+	scanning layer 5 ... possible cavity solvent number: 73
+	scanning layer 6 ... possible cavity solvent number: 23
+	scanning layer 7 ... possible cavity solvent number: 6
+done 
+removed 5738 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 57663
+finished iteration 6
+
+
+iteration: 7
+cavity size: 4.2
+action: rotate along xy-axis by 218.509 degree
+action: translate along x-axis by -2.00703Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 768.111Å 897.395Å 1011.68Å 
+solvent box dimension: 41 48 54
+x max,min: 778.071 -2.288
+y max,min: 911.401 -1.829
+z max,min: 1025.44 -2.549
+cell-length: 6 A
+cell dimension: 131 153 172
+add solvent ... done
+total number of surface solvent molecule added: 22954752
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 88144 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 262372
+	scanning layer 2 ... possible cavity solvent number: 3331
+	scanning layer 3 ... possible cavity solvent number: 845
+	scanning layer 4 ... possible cavity solvent number: 265
+	scanning layer 5 ... possible cavity solvent number: 93
+	scanning layer 6 ... possible cavity solvent number: 31
+	scanning layer 7 ... possible cavity solvent number: 11
+done 
+removed 6039 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 68370
+finished iteration 7
+
+
+iteration: 8
+cavity size: 4.2
+action: rotate along yz-axis by 49.4034 degree
+action: translate along x-axis by -1.43983Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 200.336Å 1410.03Å 1415.23Å 
+solvent box dimension: 11 75 75
+x max,min: 208.071 -2.288
+y max,min: 1424.4 -1.829
+z max,min: 1424.44 -2.549
+cell-length: 6 A
+cell dimension: 36 238 238
+add solvent ... done
+total number of surface solvent molecule added: 13365000
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 83126 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 253321
+	scanning layer 2 ... possible cavity solvent number: 3186
+	scanning layer 3 ... possible cavity solvent number: 863
+	scanning layer 4 ... possible cavity solvent number: 264
+	scanning layer 5 ... possible cavity solvent number: 92
+	scanning layer 6 ... possible cavity solvent number: 32
+	scanning layer 7 ... possible cavity solvent number: 9
+	scanning layer 8 ... possible cavity solvent number: 3
+	scanning layer 9 ... possible cavity solvent number: 1
+done 
+removed 5810 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 57366
+finished iteration 8
+
+
+iteration: 9
+cavity size: 4.2
+action: rotate along xy-axis by 144.34 degree
+action: translate along x-axis by -1.9226Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 734.073Å 916.649Å 1011.68Å 
+solvent box dimension: 39 49 54
+x max,min: 740.071 -2.288
+y max,min: 930.401 -1.829
+z max,min: 1025.44 -2.549
+cell-length: 6 A
+cell dimension: 124 156 172
+add solvent ... done
+total number of surface solvent molecule added: 22289904
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 87279 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 261237
+	scanning layer 2 ... possible cavity solvent number: 3315
+	scanning layer 3 ... possible cavity solvent number: 818
+	scanning layer 4 ... possible cavity solvent number: 234
+	scanning layer 5 ... possible cavity solvent number: 85
+	scanning layer 6 ... possible cavity solvent number: 30
+	scanning layer 7 ... possible cavity solvent number: 11
+	scanning layer 8 ... possible cavity solvent number: 5
+	scanning layer 9 ... possible cavity solvent number: 2
+done 
+removed 6033 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 71118
+finished iteration 9
+
+
+iteration: 10
+cavity size: 4.2
+action: rotate along xy-axis by 359.613 degree
+action: translate along x-axis by -2.19067Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 206.226Å 1012.63Å 1011.68Å 
+solvent box dimension: 11 54 54
+x max,min: 208.071 -2.288
+y max,min: 1025.4 -1.829
+z max,min: 1025.44 -2.549
+cell-length: 6 A
+cell dimension: 36 172 172
+add solvent ... done
+total number of surface solvent molecule added: 6928416
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 80184 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 247089
+	scanning layer 2 ... possible cavity solvent number: 3005
+	scanning layer 3 ... possible cavity solvent number: 805
+	scanning layer 4 ... possible cavity solvent number: 262
+	scanning layer 5 ... possible cavity solvent number: 93
+	scanning layer 6 ... possible cavity solvent number: 27
+	scanning layer 7 ... possible cavity solvent number: 8
+	scanning layer 8 ... possible cavity solvent number: 2
+	scanning layer 9 ... possible cavity solvent number: 1
+done 
+removed 5574 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 56778
+finished iteration 10
+
+
+iteration: 11
+cavity size: 4.2
+action: rotate along xz-axis by 302.08 degree
+action: translate along x-axis by 0.0724214Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 946.952Å 1011.68Å 686.188Å 
+solvent box dimension: 50 54 37
+x max,min: 949.071 -2.288
+y max,min: 1025.4 -1.829
+z max,min: 702.441 -2.549
+cell-length: 6 A
+cell dimension: 159 172 118
+add solvent ... done
+total number of surface solvent molecule added: 21578400
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 82429 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 251388
+	scanning layer 2 ... possible cavity solvent number: 3070
+	scanning layer 3 ... possible cavity solvent number: 841
+	scanning layer 4 ... possible cavity solvent number: 258
+	scanning layer 5 ... possible cavity solvent number: 84
+	scanning layer 6 ... possible cavity solvent number: 30
+	scanning layer 7 ... possible cavity solvent number: 8
+	scanning layer 8 ... possible cavity solvent number: 2
+done 
+removed 5808 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 57366
+finished iteration 11
+
+
+iteration: 12
+cavity size: 4.2
+action: rotate along xz-axis by 229.519 degree
+action: translate along x-axis by -1.14222Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 883.378Å 1011.68Å 790.382Å 
+solvent box dimension: 47 54 42
+x max,min: 892.071 -2.288
+y max,min: 1025.4 -1.829
+z max,min: 797.441 -2.549
+cell-length: 6 A
+cell dimension: 150 172 134
+add solvent ... done
+total number of surface solvent molecule added: 23024736
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 82343 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 251433
+	scanning layer 2 ... possible cavity solvent number: 3083
+	scanning layer 3 ... possible cavity solvent number: 845
+	scanning layer 4 ... possible cavity solvent number: 256
+	scanning layer 5 ... possible cavity solvent number: 73
+	scanning layer 6 ... possible cavity solvent number: 22
+	scanning layer 7 ... possible cavity solvent number: 11
+	scanning layer 8 ... possible cavity solvent number: 6
+	scanning layer 9 ... possible cavity solvent number: 4
+done 
+removed 5807 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 57234
+finished iteration 12
+
+
+iteration: 13
+cavity size: 4.2
+action: rotate along xy-axis by 350.199 degree
+action: translate along x-axis by -0.0359353Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 355.891Å 1023.03Å 1011.68Å 
+solvent box dimension: 19 54 54
+x max,min: 360.071 -2.288
+y max,min: 1025.4 -1.829
+z max,min: 1025.44 -2.549
+cell-length: 6 A
+cell dimension: 61 172 172
+add solvent ... done
+total number of surface solvent molecule added: 11967264
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 81587 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 250103
+	scanning layer 2 ... possible cavity solvent number: 3049
+	scanning layer 3 ... possible cavity solvent number: 793
+	scanning layer 4 ... possible cavity solvent number: 237
+	scanning layer 5 ... possible cavity solvent number: 77
+	scanning layer 6 ... possible cavity solvent number: 27
+	scanning layer 7 ... possible cavity solvent number: 8
+	scanning layer 8 ... possible cavity solvent number: 1
+done 
+removed 5716 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 58065
+finished iteration 13
+
+
+iteration: 14
+cavity size: 4.2
+action: rotate along yz-axis by 189.628 degree
+action: translate along x-axis by 1.5196Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 200.527Å 1151.85Å 1163.35Å 
+solvent box dimension: 11 61 62
+x max,min: 208.071 -2.288
+y max,min: 1158.4 -1.829
+z max,min: 1177.44 -2.549
+cell-length: 6 A
+cell dimension: 36 194 197
+add solvent ... done
+total number of surface solvent molecule added: 8986032
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 91932 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 269273
+	scanning layer 2 ... possible cavity solvent number: 3462
+	scanning layer 3 ... possible cavity solvent number: 867
+	scanning layer 4 ... possible cavity solvent number: 271
+	scanning layer 5 ... possible cavity solvent number: 85
+	scanning layer 6 ... possible cavity solvent number: 24
+	scanning layer 7 ... possible cavity solvent number: 7
+done 
+removed 6253 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 64533
+finished iteration 14
+
+
+iteration: 15
+cavity size: 4.2
+action: rotate along xy-axis by 320.951 degree
+action: translate along x-axis by -0.55872Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 771.834Å 889.013Å 1011.68Å 
+solvent box dimension: 41 47 54
+x max,min: 778.071 -2.288
+y max,min: 892.401 -1.829
+z max,min: 1025.44 -2.549
+cell-length: 6 A
+cell dimension: 131 150 172
+add solvent ... done
+total number of surface solvent molecule added: 22476528
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 86440 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 259697
+	scanning layer 2 ... possible cavity solvent number: 3200
+	scanning layer 3 ... possible cavity solvent number: 801
+	scanning layer 4 ... possible cavity solvent number: 236
+	scanning layer 5 ... possible cavity solvent number: 85
+	scanning layer 6 ... possible cavity solvent number: 24
+	scanning layer 7 ... possible cavity solvent number: 7
+	scanning layer 8 ... possible cavity solvent number: 3
+	scanning layer 9 ... possible cavity solvent number: 2
+done 
+removed 5810 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 62739
+finished iteration 15
+
+
+iteration: 16
+cavity size: 4.2
+action: rotate along yz-axis by 290.781 degree
+action: translate along x-axis by -0.826233Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 198.863Å 1298.29Å 1286.39Å 
+solvent box dimension: 11 69 68
+x max,min: 208.071 -2.288
+y max,min: 1310.4 -1.829
+z max,min: 1291.44 -2.549
+cell-length: 6 A
+cell dimension: 36 219 216
+add solvent ... done
+total number of surface solvent molecule added: 11148192
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 85567 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 257819
+	scanning layer 2 ... possible cavity solvent number: 3248
+	scanning layer 3 ... possible cavity solvent number: 853
+	scanning layer 4 ... possible cavity solvent number: 257
+	scanning layer 5 ... possible cavity solvent number: 84
+	scanning layer 6 ... possible cavity solvent number: 29
+	scanning layer 7 ... possible cavity solvent number: 8
+	scanning layer 8 ... possible cavity solvent number: 3
+done 
+removed 6054 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 60312
+finished iteration 16
+
+
+iteration: 17
+cavity size: 4.2
+action: rotate along xz-axis by 341.758 degree
+action: translate along x-axis by -2.40937Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 499.917Å 1011.68Å 1011.26Å 
+solvent box dimension: 27 54 54
+x max,min: 512.071 -2.288
+y max,min: 1025.4 -1.829
+z max,min: 1025.44 -2.549
+cell-length: 6 A
+cell dimension: 86 172 172
+add solvent ... done
+total number of surface solvent molecule added: 17006112
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 82691 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 252107
+	scanning layer 2 ... possible cavity solvent number: 3127
+	scanning layer 3 ... possible cavity solvent number: 826
+	scanning layer 4 ... possible cavity solvent number: 252
+	scanning layer 5 ... possible cavity solvent number: 90
+	scanning layer 6 ... possible cavity solvent number: 28
+	scanning layer 7 ... possible cavity solvent number: 5
+	scanning layer 8 ... possible cavity solvent number: 3
+done 
+removed 5749 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 57168
+finished iteration 17
+
+
+iteration: 18
+cavity size: 4.2
+action: rotate along xz-axis by 69.197 degree
+action: translate along x-axis by -2.31809Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 1009.18Å 1011.68Å 532.85Å 
+solvent box dimension: 54 54 29
+x max,min: 1025.07 -2.288
+y max,min: 1025.4 -1.829
+z max,min: 550.441 -2.549
+cell-length: 6 A
+cell dimension: 172 172 93
+add solvent ... done
+total number of surface solvent molecule added: 18265824
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 83254 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 253605
+	scanning layer 2 ... possible cavity solvent number: 3095
+	scanning layer 3 ... possible cavity solvent number: 821
+	scanning layer 4 ... possible cavity solvent number: 226
+	scanning layer 5 ... possible cavity solvent number: 62
+	scanning layer 6 ... possible cavity solvent number: 20
+	scanning layer 7 ... possible cavity solvent number: 7
+	scanning layer 8 ... possible cavity solvent number: 1
+done 
+removed 5750 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 57693
+finished iteration 18
+
+
+iteration: 19
+cavity size: 4.2
+action: rotate along xy-axis by 125.601 degree
+action: translate along x-axis by 2.1853Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 926.485Å 728.582Å 1011.68Å 
+solvent box dimension: 49 39 54
+x max,min: 930.071 -2.288
+y max,min: 740.401 -1.829
+z max,min: 1025.44 -2.549
+cell-length: 6 A
+cell dimension: 156 124 172
+add solvent ... done
+total number of surface solvent molecule added: 22289904
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 88483 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 263694
+	scanning layer 2 ... possible cavity solvent number: 3305
+	scanning layer 3 ... possible cavity solvent number: 833
+	scanning layer 4 ... possible cavity solvent number: 248
+	scanning layer 5 ... possible cavity solvent number: 84
+	scanning layer 6 ... possible cavity solvent number: 34
+	scanning layer 7 ... possible cavity solvent number: 13
+	scanning layer 8 ... possible cavity solvent number: 6
+	scanning layer 9 ... possible cavity solvent number: 2
+done 
+removed 6054 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 70674
+finished iteration 19
+
+
+iteration: 20
+cavity size: 4.2
+action: rotate along xy-axis by 164.773 degree
+action: translate along x-axis by -2.68787Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 447.847Å 1017.17Å 1011.68Å 
+solvent box dimension: 24 54 54
+x max,min: 455.071 -2.288
+y max,min: 1025.4 -1.829
+z max,min: 1025.44 -2.549
+cell-length: 6 A
+cell dimension: 77 172 172
+add solvent ... done
+total number of surface solvent molecule added: 15116544
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 83655 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 253694
+	scanning layer 2 ... possible cavity solvent number: 3165
+	scanning layer 3 ... possible cavity solvent number: 812
+	scanning layer 4 ... possible cavity solvent number: 249
+	scanning layer 5 ... possible cavity solvent number: 79
+	scanning layer 6 ... possible cavity solvent number: 22
+	scanning layer 7 ... possible cavity solvent number: 10
+	scanning layer 8 ... possible cavity solvent number: 5
+done 
+removed 5868 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 69915
+finished iteration 20
+
+
+iteration: 21
+cavity size: 4.2
+action: rotate along yz-axis by 349.428 degree
+action: translate along x-axis by -1.46563Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 200.398Å 1170.85Å 1173.29Å 
+solvent box dimension: 11 62 62
+x max,min: 208.071 -2.288
+y max,min: 1177.4 -1.829
+z max,min: 1177.44 -2.549
+cell-length: 6 A
+cell dimension: 36 197 197
+add solvent ... done
+total number of surface solvent molecule added: 9133344
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 82594 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 252128
+	scanning layer 2 ... possible cavity solvent number: 3120
+	scanning layer 3 ... possible cavity solvent number: 840
+	scanning layer 4 ... possible cavity solvent number: 259
+	scanning layer 5 ... possible cavity solvent number: 83
+	scanning layer 6 ... possible cavity solvent number: 25
+	scanning layer 7 ... possible cavity solvent number: 5
+	scanning layer 8 ... possible cavity solvent number: 1
+done 
+removed 5776 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 56700
+finished iteration 21
+
+
+iteration: 22
+cavity size: 4.2
+action: rotate along xz-axis by 95.9997 degree
+action: translate along x-axis by 1.96515Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 1027.73Å 1011.68Å 294.496Å 
+solvent box dimension: 55 54 16
+x max,min: 1044.07 -2.288
+y max,min: 1025.4 -1.829
+z max,min: 303.441 -2.549
+cell-length: 6 A
+cell dimension: 175 172 51
+add solvent ... done
+total number of surface solvent molecule added: 10264320
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 88014 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 262333
+	scanning layer 2 ... possible cavity solvent number: 3350
+	scanning layer 3 ... possible cavity solvent number: 904
+	scanning layer 4 ... possible cavity solvent number: 271
+	scanning layer 5 ... possible cavity solvent number: 79
+	scanning layer 6 ... possible cavity solvent number: 28
+	scanning layer 7 ... possible cavity solvent number: 10
+	scanning layer 8 ... possible cavity solvent number: 6
+	scanning layer 9 ... possible cavity solvent number: 2
+	scanning layer 10 ... possible cavity solvent number: 1
+done 
+removed 6131 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 62079
+finished iteration 22
+
+
+iteration: 23
+cavity size: 4.2
+action: rotate along xz-axis by 273.69 degree
+action: translate along x-axis by -0.698841Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 1021.63Å 1011.68Å 256.751Å 
+solvent box dimension: 54 54 14
+x max,min: 1025.07 -2.288
+y max,min: 1025.4 -1.829
+z max,min: 265.441 -2.549
+cell-length: 6 A
+cell dimension: 172 172 45
+add solvent ... done
+total number of surface solvent molecule added: 8817984
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 84298 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 254565
+	scanning layer 2 ... possible cavity solvent number: 3298
+	scanning layer 3 ... possible cavity solvent number: 858
+	scanning layer 4 ... possible cavity solvent number: 251
+	scanning layer 5 ... possible cavity solvent number: 75
+	scanning layer 6 ... possible cavity solvent number: 25
+	scanning layer 7 ... possible cavity solvent number: 15
+done 
+removed 6071 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 59235
+finished iteration 23
+
+
+iteration: 24
+cavity size: 4.2
+action: rotate along xy-axis by 191.378 degree
+action: translate along x-axis by 0.939253Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 382.083Å 1024.68Å 1011.68Å 
+solvent box dimension: 21 54 54
+x max,min: 398.071 -2.288
+y max,min: 1025.4 -1.829
+z max,min: 1025.44 -2.549
+cell-length: 6 A
+cell dimension: 67 172 172
+add solvent ... done
+total number of surface solvent molecule added: 13226976
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 87477 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 261847
+	scanning layer 2 ... possible cavity solvent number: 3233
+	scanning layer 3 ... possible cavity solvent number: 820
+	scanning layer 4 ... possible cavity solvent number: 245
+	scanning layer 5 ... possible cavity solvent number: 69
+	scanning layer 6 ... possible cavity solvent number: 26
+	scanning layer 7 ... possible cavity solvent number: 10
+	scanning layer 8 ... possible cavity solvent number: 5
+	scanning layer 9 ... possible cavity solvent number: 2
+	scanning layer 10 ... possible cavity solvent number: 1
+	scanning layer 11 ... possible cavity solvent number: 1
+done 
+removed 5897 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 69198
+finished iteration 24
+
+
+iteration: 25
+cavity size: 4.2
+action: rotate along yz-axis by 335.461 degree
+action: translate along x-axis by -0.349229Å
+rotate solute atoms done
+bufferspace: 12.68Å 
+lengths: 197.718Å 1329.07Å 1328.3Å 
+solvent box dimension: 11 70 70
+x max,min: 208.071 -2.288
+y max,min: 1329.4 -1.829
+z max,min: 1329.44 -2.549
+cell-length: 6 A
+cell dimension: 36 222 222
+add solvent ... done
+total number of surface solvent molecule added: 11642400
+assign cell-indices to solute solvent... 
+assigned, build neighbour list
+removing clashing atoms ... done
+removed 81998 clashing solvent molecules
+computing cavity solvents ... 
+	scanning layer 1 ... possible cavity solvent number: 251513
+	scanning layer 2 ... possible cavity solvent number: 3044
+	scanning layer 3 ... possible cavity solvent number: 766
+	scanning layer 4 ... possible cavity solvent number: 245
+	scanning layer 5 ... possible cavity solvent number: 75
+	scanning layer 6 ... possible cavity solvent number: 30
+	scanning layer 7 ... possible cavity solvent number: 14
+	scanning layer 8 ... possible cavity solvent number: 6
+done 
+removed 5708 solvent molecules in cavities or distant solvent molecule
+computing depth value ... 
+computing surface solvent
+finished computing non-redundant surface solvent: 56994
+finished iteration 25
+

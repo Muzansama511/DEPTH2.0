@@ -26,8 +26,8 @@ from make_depth_db_module import Make_depth_db
 mdb = Make_depth_db()
 mdb.generate_atom_depth_file('1a0m.pdb','/tmp') # generates the depth files for 1a0m.pdb in /tmp which uses globular depth
 mdb.generate_atom_memb_depth_file('1a0m.pdb','/tmp', DISTANCE, DIVISIONS, TIMES_PARAM) # generates the depth files for 1a0m.pdb in /tmp which uses membrane depth
-mdb.generate_atom_mono_depth_file('1a0m.pdb','/tmp','A') # generates the depth files for 1a0m.pdb in /tmp which uses globular depth isolating the input chain 'A'
-mdb.generate_atom_mono_memb_depth_file('1a0m.pdb','/tmp','A', DIVISIONS, TIMES_PARAM) # generates the depth files for 1a0m.pdb in /tmp which uses membrane depth isolating the input chain 'A'
+mdb.generate_atom_mono_depth_file('1a0m.pdb','A','/tmp') # generates the depth files for 1a0m.pdb in /tmp which uses globular depth isolating the input chain 'A'
+mdb.generate_atom_mono_memb_depth_file('1a0m.pdb','A','/tmp', DIVISIONS, TIMES_PARAM) # generates the depth files for 1a0m.pdb in /tmp which uses membrane depth isolating the input chain 'A'
 mdb.generate_atom_no_memb_depth_file('1a0m.pdb','/tmp') # generates the depth files for 1a0m.pdb in /tmp (Same as globular depth)
 '''
 
@@ -387,13 +387,13 @@ class Make_depth_db:
         pl1 = PDB(pdb_path)
         df_dict = pl1.div_df
         atm_df = df_dict['ATOM']
-        atm_df = atm_df[atm_df["label_asym_id"] == chain.upper()]
+        atm_df = atm_df[atm_df['chain_id'] == chain.upper()]
         if len(atm_df)==0:
             print(f'No chain {chain} found in pdb {pdb_name}')
             return None
         hetatm_df = df_dict['HETATM']
-        not_dummy_atoms = hetatm_df[hetatm_df["label_comp_id"]!='DUM']
-        dummy_atoms = hetatm_df[hetatm_df["label_comp_id"]=='DUM']
+        not_dummy_atoms = hetatm_df[hetatm_df['res_name']!='DUM']
+        dummy_atoms = hetatm_df[hetatm_df['res_name']=='DUM']
         
         if len(dummy_atoms)==0:
             print(f'ERROR NO MEMBRANE PRESENT {pdb_name}')
@@ -433,13 +433,13 @@ class Make_depth_db:
         pl1 = CIF(pdb_path)
         df_dict = pl1.div_df
         atm_df = df_dict['ATOM']
-        atm_df = atm_df[atm_df['chain_id'] == chain.upper()]
+        atm_df = atm_df[atm_df["label_asym_id"] == chain.upper()]
         if len(atm_df)==0:
             print(f'No chain {chain} found in cif {pdb_name}')
             return None
         hetatm_df = df_dict['HETATM']
-        not_dummy_atoms = hetatm_df[hetatm_df['res_name']!='DUM']
-        dummy_atoms = hetatm_df[hetatm_df['res_name']=='DUM']
+        not_dummy_atoms = hetatm_df[hetatm_df["label_comp_id"]!='DUM']
+        dummy_atoms = hetatm_df[hetatm_df["label_comp_id"]=='DUM']
         
         if len(dummy_atoms)==0:
             print(f'ERROR NO MEMBRANE PRESENT {pdb_name}')
@@ -626,8 +626,3 @@ class Make_depth_db:
             if x.endswith(y):
                 return True
         return False
-
-
-# trial = Make_depth_db(work_dir = '/Users/deepshah/Downloads/make_depth_db_module/tmp', keep='trial_sol')
-# # trial.generate_atom_memb_depth_file('/Users/deepshah/Downloads/make_depth_db_module/9PNA.cif','/Users/deepshah/Downloads/make_depth_db_module/9PNA_files', DISTANCE, DIVISIONS, TIMES_PARAM)
-# trial.generate_atom_memb_depth_file('/Users/deepshah/Downloads/make_depth_db_module/oriented_with_membrane(1).pdb','/Users/deepshah/Downloads/make_depth_db_module/9PNA_files', DISTANCE, DIVISIONS, TIMES_PARAM)
